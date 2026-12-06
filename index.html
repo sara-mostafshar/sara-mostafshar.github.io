@@ -94,6 +94,30 @@
 
   footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 14px; text-align: center; }
 </style>
+
+
+
+
+
+
+
+
+
+
+<!-- i18n-head --><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700;800&display=swap">
+<style>
+.lang-btn{font:700 14px/1 Vazirmatn,system-ui,sans-serif;cursor:pointer;border:1.5px solid currentColor;border-radius:999px;padding:8px 14px;min-height:36px;background:transparent;color:inherit}
+.lang-btn:hover{filter:brightness(1.15)}
+.lang-float{position:fixed;top:12px;right:12px;z-index:9999;background:#7C3AED;color:#fff;border-color:#7C3AED;box-shadow:0 2px 10px rgba(0,0,0,.25)}
+html[dir=rtl] .lang-float{right:auto;left:12px}
+html.lang-fa body, html.lang-fa button, html.lang-fa input, html.lang-fa select, html.lang-fa textarea{font-family:Vazirmatn,system-ui,sans-serif}
+html.lang-fa body{line-height:1.75}
+html[dir=rtl] canvas, html[dir=rtl] .ltr, html[dir=rtl] code{direction:ltr}
+nav .lang-btn{margin-left:16px;color:#F1F5F9;border-color:#8B5CF6;background:rgba(124,58,237,.25);padding:6px 12px;min-height:32px}
+html[dir=rtl] nav .links a{margin-left:0;margin-right:20px} html[dir=rtl] nav .lang-btn{margin-left:0;margin-right:16px}
+html[dir=rtl] .about ul{padding-left:0;padding-right:20px} html[dir=rtl] .thumb .play{right:auto;left:10px}
+@media (max-width:640px){nav .lang-btn{margin-left:10px}}
+</style><!-- /i18n-head -->
 </head>
 <body>
 
@@ -101,7 +125,7 @@
   <a class="brand" href="#top">Sara Mostafshar</a>
   <div class="links"><a href="#tools">Free tools</a><a href="#agents">AI agents</a><a href="#about">About</a>
     <a class="yt" href="https://www.youtube.com/@saramostafshar7216" target="_blank" rel="noopener">YouTube</a>
-    <a class="li" href="https://www.linkedin.com/in/sara-mostafshar/" target="_blank" rel="noopener">LinkedIn</a></div>
+    <a class="li" href="https://www.linkedin.com/in/sara-mostafshar/" target="_blank" rel="noopener">LinkedIn</a><button class="lang-btn" type="button" lang="fa">فارسی</button></div>
 </div></nav>
 
 <main class="wrap" id="top">
@@ -285,6 +309,254 @@
   <a href="https://www.linkedin.com/in/sara-mostafshar/" target="_blank" rel="noopener">LinkedIn</a><br>
   All project data shown in the tools and videos is fictional sample data.
 </div></footer>
+<!-- i18n-body --><script>
+window.I18N_FA = {
+"Sara Mostafshar – AI agents and free tools for project controllers and project managers": "سارا مستفشار – ایجنت‌های AI و ابزارهای رایگان برای کنترل پروژه و مدیریت پروژه",
+"Sara Mostafshar": "سارا مستفشار",
+"Free tools": "ابزارهای رایگان",
+"AI agents": "ایجنت‌های AI",
+"About": "درباره‌ی من",
+"AI agents & free tools for project controllers and project managers": "ایجنت‌های AI و ابزارهای رایگان برای کنترل‌کننده‌های پروژه و مدیران پروژه",
+"I build AI agents and simple web tools for project controllers and project managers. They turn cost, schedule and risk data into clear, simple summaries that top management can act on.": "من ایجنت‌های AI و ابزارهای ساده‌ی تحت وب برای کنترل‌کننده‌های پروژه و مدیران پروژه می‌سازم. این ابزارها داده‌های هزینه، زمان‌بندی و ریسک را به خلاصه‌هایی روشن و ساده تبدیل می‌کنند که مدیریت ارشد بتواند بر اساس آن تصمیم بگیرد.",
+"Try the free tools": "ابزارهای رایگان را امتحان کنید",
+"Connect on LinkedIn": "ارتباط در LinkedIn",
+"▶ Watch on YouTube": "▶ تماشا در یوتیوب",
+"free web tools": "ابزار رایگان تحت وب",
+"AI report agents": "ایجنت گزارش‌نویسی با AI",
+"Cost · Schedule · Risk": "هزینه · زمان‌بندی · ریسک",
+"project controls focus": "تمرکز بر کنترل پروژه",
+"AI Project Controls Practitioner": "گواهی AI در کنترل پروژه",
+"Free tools – open and use": "ابزارهای رایگان – باز کنید و استفاده کنید",
+"No install, no sign-up. Your file is read in your own browser and is not uploaded anywhere. Each tool explains its method on the page.": "بدون نصب و بدون ثبت‌نام. فایل شما فقط در مرورگر خودتان خوانده می‌شود و جایی آپلود نمی‌شود. هر ابزار روش محاسبه‌اش را در همان صفحه توضیح می‌دهد.",
+"● Live tool · New": "● ابزار فعال · جدید",
+"● Live tool": "● ابزار فعال",
+"Change & Contingency Tracker": "ردیاب تغییرات و ذخیره‌ی احتیاطی",
+"How much contingency is left, is it running out faster than the work, and which changes need a decision now?": "چقدر از ذخیره‌ی احتیاطی (Contingency) باقی مانده، آیا سریع‌تر از پیشرفت کار مصرف می‌شود، و کدام تغییرات همین حالا نیاز به تصمیم دارند؟",
+"Upload your change log – an ERP export (SAP or others) or any Excel register – and get the answer on one page. Monte Carlo sizes your contingency; this tracker watches it.": "فهرست تغییرات خود را آپلود کنید – خروجی ERP (SAP یا سیستم‌های دیگر) یا هر فایل Excel – و جواب را در یک صفحه ببینید. مونت‌کارلو اندازه‌ی ذخیره‌ی احتیاطی را تعیین می‌کند؛ این ابزار مصرف آن را زیر نظر دارد.",
+"Contingency": "ذخیره‌ی احتیاطی",
+"Change orders": "دستور تغییرات",
+"Burn index": "شاخص مصرف",
+"ERP export": "خروجی ERP",
+"Open the tool": "باز کردن ابزار",
+"Monte Carlo Risk Analysis": "تحلیل ریسک مونت‌کارلو",
+"How much contingency do we need? Upload your cost estimate and risk register and get P50 / P80 cost and finish dates, traffic lights, the top risk drivers and a management summary in seconds.": "چقدر ذخیره‌ی احتیاطی لازم داریم؟ برآورد هزینه و ثبت ریسک‌ها را آپلود کنید و در چند ثانیه هزینه و تاریخ پایان P50 / P80، چراغ وضعیت، مهم‌ترین عوامل ریسک و یک خلاصه برای مدیریت بگیرید.",
+"Risk register": "ثبت ریسک‌ها",
+"Excel export": "خروجی Excel",
+"Schedule Health Check (DCMA 14-Point)": "چک سلامت برنامه زمان‌بندی (DCMA ۱۴ نقطه‌ای)",
+"Run the DCMA 14-point assessment on a schedule export in seconds. See which checks pass or fail, the activities behind each one, and a plain-English summary for management.": "ارزیابی ۱۴ نقطه‌ای DCMA را در چند ثانیه روی خروجی برنامه زمان‌بندی اجرا کنید. ببینید کدام آزمون‌ها قبول یا رد می‌شوند، چه فعالیت‌هایی پشت هر کدام هستند، و یک خلاصه‌ی ساده برای مدیریت بگیرید.",
+"DCMA 14-point": "DCMA ۱۴ نقطه‌ای",
+"Schedule quality": "کیفیت برنامه زمان‌بندی",
+"Planning": "برنامه‌ریزی",
+"Project Controls Dashboard": "داشبورد کنترل پروژه",
+"Drop in your monthly Excel cost report and Primavera P6 schedule (.xer) and get a dashboard with progress, SPI and CPI, data checks, the critical path, a Gantt chart and month-by-month comparison – no Power BI needed.": "گزارش ماهانه‌ی هزینه (Excel) و برنامه‌ی Primavera P6 (‎.xer) را وارد کنید و داشبوردی با پیشرفت، SPI و CPI، بررسی داده‌ها، مسیر بحرانی، نمودار گانت و مقایسه‌ی ماه‌به‌ماه بگیرید – بدون نیاز به Power BI.",
+"Monthly tracking": "پیگیری ماهانه",
+"Sample data": "داده‌ی نمونه",
+"AI agents & automations": "ایجنت‌های AI و اتوماسیون‌ها",
+"Step-by-step builds that turn monthly project data into reports for management. Each video shows how the agent works and what comes out at the end.": "ساخت قدم‌به‌قدم ایجنت‌هایی که داده‌های ماهانه‌ی پروژه را به گزارش برای مدیریت تبدیل می‌کنند. هر ویدیو نشان می‌دهد ایجنت چطور کار می‌کند و در پایان چه خروجی‌ای می‌دهد.",
+"AI agent": "ایجنت AI",
+"Monte Carlo Risk Report": "گزارش ریسک مونت‌کارلو",
+"A Python simulation sends its results to an automation that writes the management summary with AI, saves it as a document and PDF, and emails it.": "یک شبیه‌سازی Python نتایجش را به یک اتوماسیون می‌فرستد که خلاصه‌ی مدیریتی را با AI می‌نویسد، آن را به‌صورت سند و PDF ذخیره می‌کند و ایمیل می‌فرستد.",
+"▶ Watch the build": "▶ تماشای مراحل ساخت",
+"EVM Variance Reporting": "گزارش انحرافات EVM",
+"Reads the monthly EVM workbook, writes variance narratives with AI, and delivers a draft report by email with a PDF – ready for review.": "فایل ماهانه‌ی EVM را می‌خواند، توضیح انحرافات را با AI می‌نویسد و پیش‌نویس گزارش را همراه PDF با ایمیل می‌فرستد – آماده برای بازبینی.",
+"Coming next: Long-Lead Equipment Risk Radar": "به‌زودی: رادار ریسک تجهیزات با زمان تحویل طولانی",
+"Finland is in a data centre boom: 145 projects have been announced, 60 of them this year alone (Yle, 2026). Many of them compete at the same time for the same long-lead equipment: transformers, generators, switchgear, UPS and chillers.": "فنلاند در دوران رونق دیتاسنترهاست: ۱۴۵ پروژه اعلام شده که ۶۰ تای آن فقط امسال بوده است (Yle، ۲۰۲۶). بسیاری از آن‌ها هم‌زمان برای همان تجهیزات با زمان تحویل طولانی رقابت می‌کنند: ترانسفورماتور، ژنراتور، تابلو برق، UPS و چیلر.",
+"The problem: purchase orders live in SAP, and the dates site needs the equipment live in the schedule. Nobody connects the two until it's too late.": "مشکل: سفارش‌های خرید در SAP هستند و تاریخ‌هایی که سایت به تجهیزات نیاز دارد در برنامه زمان‌بندی. تا وقتی دیر نشده، کسی این دو را به هم وصل نمی‌کند.",
+"This free browser tool puts them side by side and shows the full chain on one screen:": "این ابزار رایگان تحت وب این دو را کنار هم می‌گذارد و کل زنجیره را در یک صفحه نشان می‌دهد:",
+"late PO → schedule delay → higher forecast cost (EAC)": "تأخیر سفارش خرید ← تأخیر برنامه ← افزایش هزینه‌ی پیش‌بینی‌شده (EAC)",
+"For project controllers and project managers. Built with AI, using a sample data centre project (dummy data).": "برای کنترل‌کننده‌های پروژه و مدیران پروژه. ساخته‌شده با کمک AI، با یک پروژه‌ی نمونه‌ی دیتاسنتر (داده‌های فرضی).",
+"Earlier work": "کارهای قبلی",
+"A Python project from a course I took at Harvard Extension School.": "یک پروژه‌ی Python از دوره‌ای که در Harvard Extension School گذراندم.",
+"Course project": "پروژه‌ی درسی",
+"Stock Market Data Analysis with Python": "تحلیل داده‌های بازار سهام با Python",
+"A Python and Jupyter analysis of Outotec, Metso and the OMXH25 index, made as part of a Python course at Harvard Extension School.": "تحلیل سهام Outotec، Metso و شاخص OMXH25 با Python و Jupyter، به‌عنوان بخشی از دوره‌ی Python در Harvard Extension School.",
+"Finance": "مالی",
+"▶ Watch the video": "▶ تماشای ویدیو",
+"What I do": "کار من",
+"I combine a background in finance and project controls with applied AI. My focus is cost, schedule, risk and forecasting on EPC and EPCM projects – and making the numbers easy to understand for the people who decide.": "من سابقه‌ی مالی و کنترل پروژه را با AI کاربردی ترکیب می‌کنم. تمرکزم بر هزینه، زمان‌بندی، ریسک و پیش‌بینی در پروژه‌های EPC و EPCM است – و اینکه اعداد برای تصمیم‌گیرندگان ساده و قابل‌فهم باشند.",
+"Free, transparent tools anyone can open in a browser": "ابزارهای رایگان و شفاف که هر کسی می‌تواند در مرورگر باز کند",
+"AI agents that draft monthly reports from project data": "ایجنت‌های AI که از داده‌های پروژه پیش‌نویس گزارش ماهانه تهیه می‌کنند",
+"People stay in control: every agent output is reviewed before it is used": "کنترل دست انسان می‌ماند: هر خروجی ایجنت قبل از استفاده بازبینی می‌شود",
+"Tools & credentials": "ابزارها و مدارک",
+"AI Project Controls Practitioner (AIPCP), Project Control Academy": "گواهی AI Project Controls Practitioner (AIPCP)، Project Control Academy",
+"Python (written with AI assistance), Make, Claude, ChatGPT, Gemini, GitHub Pages": "Python (نوشته‌شده با کمک AI)، Make، Claude، ChatGPT، Gemini، GitHub Pages",
+"More free tools for project controllers and project managers are on the way": "ابزارهای رایگان بیشتری برای کنترل‌کننده‌های پروژه و مدیران پروژه در راه است",
+"Follow me on LinkedIn and YouTube to get the next tool and AI agent as soon as it is published.": "من را در LinkedIn و یوتیوب دنبال کنید تا ابزار و ایجنت بعدی را به‌محض انتشار ببینید.",
+"Follow me on LinkedIn": "دنبال کردن در LinkedIn",
+"Subscribe on YouTube": "عضویت در کانال یوتیوب",
+"All project data shown in the tools and videos is fictional sample data.": "همه‌ی داده‌های پروژه در ابزارها و ویدیوها نمونه و فرضی هستند.",
+"© 2026 Sara Mostafshar ·": "© ۲۰۲۶ سارا مستفشار ·",
+"Change & Contingency Tracker image": "ردیاب تغییرات و ذخیره‌ی احتیاطی"
+};
+window.I18N_FA_RX = [
+[/^▶ Video (\d+:\d+)$/, '▶ ویدیو $1']
+];
+
+</script><script>
+/* English / فارسی language switch – Sara Mostafshar. Text is translated in the page only; your data is never changed. */
+(function () {
+  var D = window.I18N_FA || {}, RX = window.I18N_FA_RX || [];
+  var KEY = 'sm-lang', lang = 'en';
+  try { lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem(KEY) || 'en'; } catch (e) {}
+  if (lang !== 'fa') lang = 'en';
+  var orig = new WeakMap(), attrOrig = new WeakMap(), busy = false, missing = new Set();
+  var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEXTAREA: 1, CODE: 1, SVG: 1, CANVAS: 1 };
+  var LETTERS = /[A-Za-z]{2}/;
+  function norm(s) { return s.replace(/[\u2066-\u2069]/g, '').replace(/\s+/g, ' ').trim(); }
+  var LTR_RUN = /(?:[−+-]?(?:EUR|USD|GBP|SEK) [\d,.]+[kM]?|[−+-]?\d[\d,.]*\s?[kM]?\s(?:EUR|USD|GBP|SEK)\b|\b\d{4}-\d{2}-\d{2}\b|\b\d{2}\.\d{2}\.\d{4}\b|\b\d{1,2}[ .](?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]*\.?[ .]\d{4}\b|\b(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)[a-z]* \d{4}\b|\b[A-Z]{1,4}[- ]?\d[\w./-]*|(?:^|(?<=[\s(]))[−+-]\d[\d,.]*%?)/g;
+  function bidi(s) { return typeof s === 'string' && /[\u0600-\u06FF]/.test(s) && s.indexOf('\u2068') < 0 ? s.replace(LTR_RUN, '\u2068$&\u2069') : s; }
+  function fixDir(n) {
+    var v = n.nodeValue, nv = v;
+    if (!/\d/.test(v) || /[\u2066\u2068]/.test(v)) return;
+    if (/[\u0600-\u06FF]/.test(v)) nv = bidi(v);
+    else if (v.trim()) nv = v.replace(/\S[\s\S]*\S|\S/, '\u2066$&\u2069');
+    if (nv !== v) { if (!orig.has(n)) orig.set(n, v); n.nodeValue = nv; }
+  }
+  function look0(k) {
+    if (!k) return null;
+    if (Object.prototype.hasOwnProperty.call(D, k)) return D[k];
+    for (var i = 0; i < RX.length; i++) {
+      var m = k.match(RX[i][0]);
+      if (m) { var r = typeof RX[i][1] === 'function' ? RX[i][1].apply(null, m) : k.replace(RX[i][0], RX[i][1]); if (r != null) return r; }
+    }
+    return null;
+  }
+  function look(k) { var r = look0(k); return r == null ? r : bidi(String(r)); }
+  window.I18N_T = function (s) { if (lang !== 'fa') return s; var t = look(norm(String(s))); return t == null ? s : t; };
+  function skipped(el) { return !el || SKIP[el.tagName] || el.closest('[data-noi18n],code,svg'); }
+  function keyOf(el) {
+    var parts = [], kids = [], hasText = false;
+    el.childNodes.forEach(function (n) {
+      if (n.nodeType === 3) { parts.push(n.nodeValue); if (LETTERS.test(n.nodeValue)) hasText = true; }
+      else if (n.nodeType === 1) { parts.push('{' + kids.length + '}'); kids.push(n); }
+    });
+    return { key: norm(parts.join('')), kids: kids, hasText: hasText };
+  }
+  function translateEl(el) {
+    if (skipped(el)) return;
+    if (!orig.has(el)) {
+      var k = keyOf(el);
+      if (k.hasText) {
+        var t = look(k.key);
+        if (t != null && k.kids.length) {
+          orig.set(el, Array.prototype.slice.call(el.childNodes));
+          var frag = document.createDocumentFragment();
+          String(t).split(/(\{\d+\})/).forEach(function (p) {
+            var m = p.match(/^\{(\d+)\}$/);
+            if (m && k.kids[+m[1]]) frag.appendChild(k.kids[+m[1]]);
+            else if (p) frag.appendChild(document.createTextNode(p));
+          });
+          el.replaceChildren(frag);
+        } else if (t != null && t !== k.key) {
+          orig.set(el, Array.prototype.slice.call(el.childNodes));
+          el.replaceChildren(document.createTextNode(t));
+        } else {
+          el.childNodes.forEach(function (n) {
+            if (n.nodeType !== 3 || !LETTERS.test(n.nodeValue)) return;
+            var tt = look(norm(n.nodeValue));
+            if (tt != null) { var nv = n.nodeValue.replace(/\S[\s\S]*\S|\S/, tt); if (nv !== n.nodeValue) { orig.set(n, n.nodeValue); n.nodeValue = nv; } }
+            else missing.add(norm(n.nodeValue));
+          });
+          if (k.kids.length) missing.add('[block] ' + k.key);
+        }
+      }
+    }
+    el.childNodes.forEach(function (n) { if (n.nodeType === 3) fixDir(n); });
+    ['placeholder', 'title', 'aria-label', 'alt'].forEach(function (a) {
+      var v = el.getAttribute && el.getAttribute(a);
+      if (!v || !LETTERS.test(v)) return;
+      var t = look(norm(v));
+      if (t != null && t !== v) { var o = attrOrig.get(el) || {}; if (!(a in o)) o[a] = v; attrOrig.set(el, o); el.setAttribute(a, t); }
+    });
+    Array.prototype.slice.call(el.children).forEach(translateEl);
+  }
+  function restoreEl(el) {
+    if (el.nodeType === 1) {
+      var o = attrOrig.get(el); if (o) { for (var a in o) el.setAttribute(a, o[a]); attrOrig.delete(el); }
+    }
+    if (orig.has(el)) {
+      var v = orig.get(el); orig.delete(el);
+      if (el.nodeType === 3) { el.nodeValue = v; return; }
+      el.replaceChildren.apply(el, v);
+    }
+    Array.prototype.slice.call(el.childNodes).forEach(restoreEl);
+  }
+  var docTitle = document.title;
+  function charts() {
+    if (!window.Chart || !Chart.instances) return;
+    Object.values(Chart.instances).forEach(function (c) { try { c.update('none'); } catch (e) {} });
+  }
+  function chartPlugin() {
+    if (!window.Chart || Chart.__i18n) return; Chart.__i18n = true;
+    function tr(v) { return Array.isArray(v) ? v.map(tr) : (typeof v === 'string' ? window.I18N_T(v) : v); }
+    function swap(obj, prop, store) {
+      if (!obj || obj[prop] == null) return;
+      var cur = obj[prop], sk = '__i18n_' + prop;
+      if (!obj[sk] || (JSON.stringify(cur) !== JSON.stringify(obj[sk].fa) && JSON.stringify(cur) !== JSON.stringify(obj[sk].en))) obj[sk] = { en: cur };
+      var en = obj[sk].en, fa = tr(en); obj[sk].fa = fa;
+      obj[prop] = lang === 'fa' ? fa : en;
+    }
+    Chart.register({ id: 'i18n', beforeUpdate: function (c) {
+      var d = c.config.data, o = c.config.options || {}, pl = o.plugins || {};
+      swap(d, 'labels'); (d.datasets || []).forEach(function (s) { swap(s, 'label'); });
+      if (pl.title) swap(pl.title, 'text');
+      Object.values(o.scales || {}).forEach(function (s) { if (s && s.title) swap(s.title, 'text'); });
+    } });
+  }
+  var obs = new MutationObserver(function (list) {
+    if (busy || lang !== 'fa') return;
+    busy = true;
+    list.forEach(function (m) {
+      var t = m.type === 'characterData' ? m.target.parentElement : m.target;
+      if (!t || t.nodeType !== 1) return;
+      if (m.type === 'childList') { orig.delete(t); m.addedNodes.forEach(function (n) { if (n.nodeType === 1) translateEl(n); }); translateEl(t); }
+      else if (m.type === 'characterData') { orig.delete(m.target); orig.delete(t); translateEl(t); }
+      else if (m.type === 'attributes') { var o = attrOrig.get(t); if (o) delete o[m.attributeName]; translateEl(t); }
+    });
+    obs.takeRecords();
+    busy = false;
+  });
+  function linkLang() {
+    document.querySelectorAll('a[href*="sara-mostafshar.github.io"]').forEach(function (a) {
+      try { var u = new URL(a.href); if (lang === 'fa') u.searchParams.set('lang', 'fa'); else u.searchParams.delete('lang'); a.href = u.toString(); } catch (e) {}
+    });
+  }
+  function apply() {
+    busy = true;
+    var h = document.documentElement;
+    h.lang = lang === 'fa' ? 'fa' : 'en'; h.dir = lang === 'fa' ? 'rtl' : 'ltr';
+    h.classList.toggle('lang-fa', lang === 'fa');
+    if (lang === 'fa') { translateEl(document.body); document.title = window.I18N_T(docTitle); }
+    else { restoreEl(document.body); document.title = docTitle; }
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.textContent = lang === 'fa' ? 'English' : 'فارسی'; b.setAttribute('lang', lang === 'fa' ? 'en' : 'fa'); b.setAttribute('aria-label', lang === 'fa' ? 'Switch to English' : 'تغییر زبان به فارسی'); });
+    linkLang(); charts();
+    obs.takeRecords();
+    busy = false;
+    if (lang === 'fa') obs.observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['placeholder', 'title', 'aria-label', 'alt'] });
+    else obs.disconnect();
+  }
+  function set(l) {
+    lang = l; try { localStorage.setItem(KEY, l); } catch (e) {}
+    try { var u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.set('lang', l); history.replaceState(null, '', u); } } catch (e) {}
+    busy = true; obs.disconnect();
+    try { document.dispatchEvent(new CustomEvent('i18n:change', { detail: { lang: l } })); } catch (e) {}
+    busy = false;
+    apply();
+    try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: 'lang-' + l, title: 'lang-' + l, event: true }); } catch (e) {}
+  }
+  window.I18N_LANG = function () { return lang; };
+  window.I18N_MISSING = function () { return Array.from(missing); };
+  function init() {
+    if (!document.querySelector('.lang-btn')) {
+      var b = document.createElement('button'); b.className = 'lang-btn lang-float'; b.type = 'button'; document.body.appendChild(b);
+    }
+    document.querySelectorAll('.lang-btn').forEach(function (b) { b.addEventListener('click', function () { set(lang === 'fa' ? 'en' : 'fa'); }); });
+    chartPlugin();
+    apply();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
+})();
+</script><!-- /i18n-body -->
 <!-- Visitor count (GoatCounter, no cookies) -->
 <script>
 /* Anonymous usage counting with GoatCounter: only button names are sent, never file contents or data. */
