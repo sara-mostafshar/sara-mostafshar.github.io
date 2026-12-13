@@ -144,7 +144,7 @@ html[dir=rtl] .about ul{padding-left:0;padding-right:20px} html[dir=rtl] .thumb 
   </div>
 
   <div class="stats">
-    <div class="stat"><b>4</b><span>free web tools</span></div>
+    <div class="stat"><b>5</b><span>free web tools</span></div>
     <div class="stat"><b>2</b><span>AI report agents</span></div>
     <div class="stat"><b>Cost · Schedule · Risk</b><span>project controls focus</span></div>
     <div class="stat"><b>AIPCP</b><span>AI Project Controls Practitioner</span></div>
@@ -155,10 +155,24 @@ html[dir=rtl] .about ul{padding-left:0;padding-right:20px} html[dir=rtl] .thumb 
     <p class="sub">No install, no sign-up. Your file is read in your own browser and is not uploaded anywhere. Each tool explains its method on the page.</p>
     <div class="grid">
       <article class="card featured">
+        <a class="thumb" href="https://sara-mostafshar.github.io/long-lead-equipment-risk-radar/" target="_blank" rel="noopener">
+          <img alt="Long-Lead Equipment Risk Radar" src="thumbnails/thumbnail_free_tool_long_lead_equipment_risk.jpg"></a>
+        <div class="body">
+          <span class="tag live">● Live tool · New</span>
+          <h3>Long-Lead Equipment Risk Radar</h3>
+          <p><b>Data centres are booming – but transformers and generators take up to three years to arrive.</b> Put your purchase order dates (SAP or any ERP system) next to your schedule dates (for example Primavera P6) and see in seconds which equipment will arrive late, what the delay could cost and what to order next. For project managers, controllers, schedulers, procurement and logistics teams.</p>
+          <div class="chips"><span class="chip">Long-lead items</span><span class="chip">Procurement</span><span class="chip">Delay cost</span><span class="chip">Data centres</span></div>
+          <div class="actions">
+            <a class="btn primary" href="https://sara-mostafshar.github.io/long-lead-equipment-risk-radar/" target="_blank" rel="noopener">Open the tool</a>
+            <!-- VIDEO: add <a class="btn ghost" href="https://youtu.be/VIDEO_ID" target="_blank" rel="noopener">▶ Video 2:35</a> after the YouTube upload -->
+          </div>
+        </div>
+      </article>
+      <article class="card featured">
         <a class="thumb" href="https://sara-mostafshar.github.io/change-contingency-tracker/" target="_blank" rel="noopener">
           <img alt="Change &amp; Contingency Tracker" src="thumbnails/thumbnail_free_tool_change_contingency_tracker.jpg"></a>
         <div class="body">
-          <span class="tag live">● Live tool · New</span>
+          <span class="tag live">● Live tool</span>
           <h3>Change &amp; Contingency Tracker</h3>
           <p><b>How much contingency is left, is it running out faster than the work, and which changes need a decision now?</b> Upload your change log – an ERP export (SAP or others) or any Excel register – and get the answer on one page. Monte Carlo sizes your contingency; this tracker watches it.</p>
           <div class="chips"><span class="chip">Contingency</span><span class="chip">Change orders</span><span class="chip">Burn index</span><span class="chip">ERP export</span></div>
@@ -562,7 +576,7 @@ window.I18N_FA_RX = [
 /* Anonymous usage counting with GoatCounter: only button names are sent, never file contents or data. */
 (function(){
   function gc(name){ try{ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:name,title:name,event:true}); }catch(e){} }
-  var CLICKS=[["a[href*=\"change-contingency-tracker\"]","home-open-change-contingency-tracker"],["a[href*=\"monte-carlo-risk-analysis\"]","home-open-monte-carlo"],["a[href*=\"schedule-health-check\"]","home-open-schedule-health-check"],["a[href$=\".zip\"]","home-download-dashboard-sample"],["a[href*=\"project-controls-dashboard\"]","home-open-dashboard"],["a[href*=\"linkedin.com\"]","home-linkedin"],["a[href*=\"youtube.com/@\"]","home-youtube-channel"],["a[href*=\"youtu.be/\"]",function(el){return "home-video-"+el.getAttribute("href").split("/").pop();}],["a[href*=\"github.com/sara\"]","home-github"]];
+  var CLICKS=[["a[href*=\"long-lead-equipment-risk-radar\"]","home-open-long-lead-radar"],["a[href*=\"change-contingency-tracker\"]","home-open-change-contingency-tracker"],["a[href*=\"monte-carlo-risk-analysis\"]","home-open-monte-carlo"],["a[href*=\"schedule-health-check\"]","home-open-schedule-health-check"],["a[href$=\".zip\"]","home-download-dashboard-sample"],["a[href*=\"project-controls-dashboard\"]","home-open-dashboard"],["a[href*=\"linkedin.com\"]","home-linkedin"],["a[href*=\"youtube.com/@\"]","home-youtube-channel"],["a[href*=\"youtu.be/\"]",function(el){return "home-video-"+el.getAttribute("href").split("/").pop();}],["a[href*=\"github.com/sara\"]","home-github"]];
   var CHANGES=[];
   document.addEventListener("click",function(e){
     for(var i=0;i<CLICKS.length;i++){ var el=e.target.closest&&e.target.closest(CLICKS[i][0]); if(el){ var n=CLICKS[i][1]; gc(typeof n==="function"?n(el):n); return; } }
